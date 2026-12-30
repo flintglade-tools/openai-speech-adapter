@@ -1,0 +1,10 @@
+{
+  "name": "openai-speech-adapter",
+  "version": "1.0.0",
+  "description": "OpenAI's /v1/audio/speech request, answered by ElevenLabs, Inworld or Fish Audio with your own key",
+  "license": "MIT",
+  "type": "module",
+  "main": "worker.js",
+  "repository": "github:flintglade-tools/openai-speech-adapter",
+  "scripts": { "start": "node serve.mjs", "test": "node --test" }
+}
